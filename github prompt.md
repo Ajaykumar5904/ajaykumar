@@ -45,8 +45,8 @@
 &nbsp;
 
 ```yaml
-name: Your Name
-role: Software Engineer · AI/ML Engineer · Full Stack Developer
+name: Ajay Kumar
+role: Software Engineer · Data Analyst · Data Scientist
 focus: Building performant, scalable, production-grade systems
 mindset: Product-driven engineering with deep technical craftsmanship
 ```
@@ -57,7 +57,7 @@ mindset: Product-driven engineering with deep technical craftsmanship
 
 &nbsp;
 
-I'm a software engineer with a strong foundation in **full-stack development** and a specialized focus on **AI/ML systems** — from data pipelines to model deployment. I care about writing clean, maintainable code and designing architectures that scale gracefully under real-world load. My approach blends engineering rigor with product thinking: every system I build is designed around measurable user and business impact.
+I'm a software engineer with a strong foundation in **Data Anakyst using Python** and a specialized focus on **AI/ML systems** — from data pipelines to model deployment. I care about writing clean, maintainable code and designing architectures that scale gracefully under real-world load. My approach blends engineering rigor with product thinking: every system I build is designed around measurable user and business impact.
 
 **🔭 Open To:** Software Engineering roles · AI/ML Engineering roles · Full-Stack opportunities · Open-source collaboration · Freelance/contract work
 
